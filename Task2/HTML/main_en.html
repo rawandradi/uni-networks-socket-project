@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>ENCS3320-Webserver</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <h1 style="color:rgb(26, 26, 255);">Welcome to ENCS3320 - Computer Networks Webserver</h1>
+
+  <div class="team-box">
+    <h2>member card</h2>
+    <p><strong>Name:</strong> Rawand Radi </p>
+    <p><strong>ID:</strong> 1221054 </p>
+    <p><strong>About me:</strong> I am a third-year computer engineering student at Birzeit University. 
+      I have worked on different projects related to programming, digital systems, and data analysis.
+       I'm skilled in C, C++, Python, and HTML. I enjoy solving problems, building software tools, and learning new technologies.
+       In my free time, I like walking, listening to music, and exploring creative hobbies.</p>
+    <img src="../imgs/myPhoto.png" alt="Your Photo">
+  </div>
+
+  <h2>Topic from Chapter 1: Security in Computer Networks</h2>
+
+  <p>
+    Network security is the practice of protecting computer networks and the data they contain from unauthorized access,
+    misuse, or attacks.
+    When the internet was first created, security was not a primary concern. The original idea was to have a network
+    where users could trust each other and information could flow freely.
+    This has led that attackers can exploit to access sensitive information or disrupt network operations.
+
+  </p>
+
+  <img src="../imgs/Network_Security.jpg" alt="Network Security">
+
+  <h2>Common Network Security Threats:</h2>
+
+  <div>
+    <h3><strong>Malware</strong></h3>
+    <p><br>
+      <br>
+      <img src="../imgs/Maleware.jpg" alt="Maleware attack"><br>
+
+      <br>is like a type of computer virus that can infect your computer or device.
+      It can spread through emails or websites and even record your keystrokes or websites you visit.
+      This information can then be sent to someone else.
+      Malware can also turn your device into a part of a group of infected devices called a botnet,
+      which can be used for sending out spam emails or even attacking websites by overwhelming them with traffic.
+    </p>
+    <ul><strong>malware can get in host from:</strong>
+      <br>
+      <li><strong>virus:</strong> self-replicating infection by receiving/executing object.</li>
+      <li><strong>worm:</strong> self-replicating infection by passively receiving object that gets itself executed.
+      </li>
+    </ul>
+  </div>
+
+
+  <div>
+    <h3> <strong>fake identity</strong></h3>
+    <img src="../imgs/fake_identity.jpg" alt="fake identity attack">
+    <p> a bad guy can pretend to be someone else online by using a fake identity.
+      They can also trick computers into thinking their messages are coming from a different source by using a technique
+      called IP spoofing.
+      This can be dangerous because it can make it harder to track down who is behind a cyber attack.</p>
+    <br>
+  </div>
+
+
+  <div> 
+    <br>
+    <h3><strong>Denial-of-Service (DoS) attacks</strong></h3>
+    <p> A denial of service attack is when bad guys try to make a website or online service unavailable by sending a lot
+      of fake traffic to it.
+      They may hack into other computers to help with this, and then send a flood of data to the target to overload and
+      crash it.</p>
+    <img src="../imgs/DoS.jpg" alt="DoS attack"><br>
+  </div>
+
+  <div>
+    <h3> Packet Interception</h3>
+    <img src="../imgs/packet.jpg" alt="Packet Sniffing Diagram">
+
+    <p><strong>What is Packet Sniffing?</strong></p>
+    <p>
+      Packet sniffing is when someone on a shared network (like Wi-Fi or Ethernet) secretly listens to data being sent
+      between devices.
+      For example, if Computer B sends a message to Computer A, a third computer (C) connected to the same network can
+      use a special setting called
+      <strong>promiscuous mode</strong> to read and record the data—even though it wasn't meant for them.
+    </p>
+    <p>
+      This intercepted data can include sensitive information like <strong>passwords or personal messages</strong>.
+      That's why secure communication
+      using encryption (like HTTPS) is important on shared networks.
+    </p>
+    <p>
+      Tools like <strong>Wireshark</strong> are used for educational purposes to analyze network traffic, but they can
+      also be used for packet sniffing.
+    </p>
+  </div>
+
+<div>
+  <h2>Key Security Principles</h2>
+  <p>Key security principles are the main ideas we follow to keep information safe, 
+    These principles are like the <strong>golden rules</strong> for protecting computers, networks, and personal information, 
+    they mainly include :
+   </p>
+  <ol>
+    <li><strong>Confidentiality:</strong> Make sure that only the right people can see the data being sent.</li>
+    <li><strong>Integrity:</strong> Making sure the data doesnt get changed or messed up while its being sent.</li>
+    <li><strong>Availability:</strong> Making sure the network and services are always working and ready when you need them.</li>    
+  </ol>
+</div>
+
+<div>
+  <h2>How to Protect Yourself from Network Attacks:</h2>
+  <img src="../imgs/security.jpg" alt="Security Principles Comic">
+  <p>Attackers often win because users make mistakes—clicking bad links, using weak passwords, 
+    or ignoring warnings. Luckily, you can prevent these by following a few simple steps:
+  </p>
+  <ul>
+    <li><strong>Enable Firewalls:</strong> Keep your system's firewall on, and use a hardware firewall on your network
+      to block unauthorized traffic.</li>
+    <li><strong>Use Strong Passwords & Multi-Factor Authentication (MFA):</strong> Avoid weak passwords. Use password
+      managers and enable MFA to add an extra layer of security to your accounts.</li>
+    <li><strong>Keep Software and Systems Updated:</strong> Regular updates patch known vulnerabilities in your
+      operating system, browser, and applications.</li>
+    <li><strong>Use Encrypted Connections:</strong> Browse websites using HTTPS and use a VPN on public Wi-Fi to protect
+      your data from eavesdropping.</li>
+    <li><strong>Secure Your Wi-Fi:</strong> Change default router credentials, enable WPA2/WPA3 encryption, and use a
+      strong Wi-Fi password.</li>
+  </ul>
+</div>
+
+<div>
+<h3>Useful links:</h3>
+<ul>
+  <li>🔗 <a href="https://gaia.cs.umass.edu/kurose_ross/index.php" target="_blank">Textbook Website</a></li>
+  <li>🔗 <a href="https://www.birzeit.edu" target="_blank">Birzeit University</a></li>
+  <li>🔗 <a href="mySite_1221054_en.html">Local File Request Page</a></li>
+</ul>
+</div>
+
+</body>
+
+</html>
